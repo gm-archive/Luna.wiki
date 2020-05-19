@@ -1,0 +1,31 @@
+The GameMaker WAD data file is an [IFF](https://en.wikipedia.org/wiki/Interchange_File_Format) file comprised of numerous chunks. Below is a list of each chunk with a description and if the chunk is read/parsed by Luna.
+
+- ✅ **GEN8** - General game information like the name, build configuration, window properties, etc.
+- ❌ **OPTN** - Game options per defined in the Main Options resource.
+- ❌ **LANG** - Currently unimplemented in GM, contains custom language data (GMLanguage)
+- ❌ **EXTN** - Extension information such as names, platforms, and function definitions
+- ❌ **SOND** - Sound names, types, effects, volume, etc
+- ❌ **AGRP** - Audio group definitions
+- ❌ **SPRT** - Sprite resources
+- ❌ **BGND** - Background resources
+- ❌ **PATH** - Path resources
+- ❌ **SCPT** - Script names and code references
+- ❌ **GLOB** - global scripts to run at game start
+- ❌ **SHDR** - Shader resources
+- ❌ **FONT** - Font resources
+- ❌ **TMLN** - Timeline resources
+- ❌ **OBJT** - Object resources 
+- ❌ **ACRV** - Animation curve resources
+- ❌ **SEQN** - Sequence resources
+- ❌ **TAGS** - Asset tag information
+- ⚠️ **ROOM** - Room resources (*partially implemented, instances and physics are not parsed*)
+- ❌ **DAFL** - Datafiles (included files, seems empty?)
+- ❌ **EMBI** - Embeded files such as splash screens, icons
+- ❌ **TPAG** - Texture page entires like position, size, etc.
+- ❌ **TGIN** - Texture page indices
+- ❌ **CODE** - Compiled bytecode for each script/event/function
+- ✅ **VARI** - List of every variable used in the project along with their type and count
+- ❌ **FUNC** - List of every function used(?)
+- ✅ **STRG** - List of every string used
+- ❌ **TXTR** - Raw PNG data for every texture in the game
+- ❌ **AUDO** - Raw WAV/OGG data for every sound used in the game
